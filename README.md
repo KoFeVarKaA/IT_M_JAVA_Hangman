@@ -4,8 +4,8 @@
 
 [Техническое задание проекта](https://zhukovsd.github.io/java-backend-learning-course/projects/currency-exchange/)
 
-[Ревью](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm207-kostya-KoFeVarKaA.md)
-(Также в репозитории лежит файл Review.md)
+[Ревью](https://github.com/raketareview/hangman-review/blob/master/content/rev-hm207-kostya-KoFeVarKaA.md) (Также в репозитории лежит файл Review.md)
+
 ---
 
 ## Скриншоты игрового процесса
